@@ -1,2 +1,3 @@
 # Bundl-Site
-Information Website for Bundl 
+Website for Bundl 
+
