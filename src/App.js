@@ -13,7 +13,7 @@ function App() {
     <div class="flex items-center justify-center" style={{ marginTop: '8%' }}>
     <img src={BundlLogo} alt="Image Description" style={{ maxWidth: '20%', height: 'auto' }}/>
     </div>
-      <div class="flex items-center justify-center">
+      <div class="flex items-center justify-center" style={{ marginBottom: '10rem' }}>
        <FormTemplate/>
       </div>
       <div style={{ position: 'fixed', bottom: 0, width: '100%' }}>
